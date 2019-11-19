@@ -9,7 +9,7 @@ Ensure these are installed before continuing.
 
 You can change Pipeline's settings to use SQLite instead of Postgres, but this is not recommended because Pipeline relies on Postgres's full-text search features.
 
-## Getting started
+## Running Pipeline locally 
 
 Pipeline is written in Python. It uses Sass and PostCSS on the frontend with webpack to glue them together.
 
@@ -68,59 +68,3 @@ Make sure you format your code with [Black](https://github.com/python/black) and
 
 With your terminal/command prompt running ```python manage.py runserver```, open another at the project folder location and run ```npm run watch```.
 Now you can edit styles at pipeline/pipeline/static/css/pipeline.scss
-
-## Status
-
-Many of the following features are partially complete, but this isn't indicated. Talk to Sid if you need to know where something is right now.
-
-- [ ] Articles
-  - [x] Index pages
-  - [ ] Article pages
-    - [x] Basic layout
-    - [ ] Section-specific layouts
-    - [x] Editor previews
-  - [x] Summaries
-  - [x] Kickers
-    - [x] Autocomplete
-  - [x] Subdecks
-  - [ ] Archive pages
-  - [ ] WordPress importer
-  - [ ] Old site importer
-  - [x] Related to authors
-- [ ] Photos
-  - [x] Uploads
-  - [x] Captions
-  - [x] Bylines
-  - [x] Multiple per article
-  - [x] Galleries
-- [ ] Syndication
-  - [x] RSS feed
-  - [x] Sitemap
-  - [x] Facebook tags
-  - [x] Twitter tags
-  - [ ] oEmbed
-  - [ ] Apple News
-- [ ] Home page
-  - [x] Basic article prioritization
-  - [ ] Full user control of column layout
-- [ ] Staff
-  - [x] Index page
-  - [ ] Individual pages
-    - [x] Authored articles
-    - [ ] Bylined photos
-  - [x] Positions/terms
-  - [x] Staff photos
-- [ ] Contact
-  - [x] Email addresses on staff pages
-- [ ] Users
-  - [x] Basic publish permission level
-  - [x] Fine grained permissions
-  - [ ] G Suite authentication
-- [ ] Search
-  - [x] Basic headline search
-  - [x] Search all fields of articles
-  - [ ] Search non-article pages
-- [ ] Instrumentation
-  - [x] Basic Prometheus metrics
-  - [ ] DB metrics
-  - [ ] HTTP Basic auth
