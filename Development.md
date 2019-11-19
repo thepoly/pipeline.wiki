@@ -68,3 +68,4 @@ Make sure you format your code with [Black](https://github.com/python/black) and
 
 With your terminal/command prompt running ```python manage.py runserver```, open another at the project folder location and run ```npm run watch```.
 Now you can edit styles at pipeline/pipeline/static/css/pipeline.scss
+
