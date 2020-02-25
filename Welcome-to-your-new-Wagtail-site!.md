@@ -11,4 +11,6 @@ You can get to the admin panel via localhost:8000/admin. The login credentials s
 5. Navigate to Settings > Sites. Click the "Add a site" in the top right corner. The hostname and port are whatever you set them to be (typically localhost and 80 respectively), and the root page should be the home page you just made.
 
 ### Creating something similar to [poly.rpi.edu](poly.rpi.edu)
-1.
+1. You can request part of the actual database of articles from the technology director of _The Poly_, but if that is not an option you should start populating the site yourself.  
+2. Make the same index pages for sections (News, Sports, Opinion, Features) and any static pages (these are on the right side of the divider on nav bar) you want. You can always add these later. 
+3. Look at articles on poly.rpi.edu and copy the content over into new child pages. You likely will not need a lot of them, just enough to work on and test whatever you're doing. 
